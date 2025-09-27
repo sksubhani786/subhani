@@ -1,0 +1,49 @@
+11:01:25.223 [main] INFO  testCases.TC001_AccountRegistrationPageTest - click on the myaccount
+11:01:25.337 [main] INFO  testCases.TC001_AccountRegistrationPageTest - click on the registor
+11:01:25.868 [main] INFO  testCases.TC001_AccountRegistrationPageTest - pass the values in the resgistration page
+11:01:27.033 [main] INFO  testCases.TC001_AccountRegistrationPageTest - validation
+11:01:27.060 [main] ERROR testCases.TC001_AccountRegistrationPageTest - test failed
+11:01:27.061 [main] DEBUG testCases.TC001_AccountRegistrationPageTest - debug logs
+11:01:33.252 [main] INFO  testCases.TC001_AccountRegistrationPageTest - *******starting the test case******
+11:01:33.252 [main] INFO  testCases.TC001_AccountRegistrationPageTest - click on the myaccount
+11:01:33.362 [main] INFO  testCases.TC001_AccountRegistrationPageTest - click on the registor
+11:01:33.907 [main] INFO  testCases.TC001_AccountRegistrationPageTest - pass the values in the resgistration page
+11:01:35.056 [main] INFO  testCases.TC001_AccountRegistrationPageTest - validation
+11:01:35.083 [main] ERROR testCases.TC001_AccountRegistrationPageTest - test failed
+11:01:35.083 [main] DEBUG testCases.TC001_AccountRegistrationPageTest - debug logs
+11:01:39.591 [main] INFO  testCases.TC001_AccountRegistrationPageTest - *******starting the test case******
+11:01:39.592 [main] INFO  testCases.TC001_AccountRegistrationPageTest - click on the myaccount
+11:01:39.864 [main] INFO  testCases.TC001_AccountRegistrationPageTest - click on the registor
+11:01:40.391 [main] INFO  testCases.TC001_AccountRegistrationPageTest - pass the values in the resgistration page
+11:01:41.558 [main] INFO  testCases.TC001_AccountRegistrationPageTest - validation
+11:01:41.575 [main] ERROR testCases.TC001_AccountRegistrationPageTest - test failed
+11:01:41.575 [main] DEBUG testCases.TC001_AccountRegistrationPageTest - debug logs
+11:02:33.412 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationPageTest - *******starting the test case******
+11:02:33.570 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationPageTest - click on the myaccount
+11:02:33.810 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationPageTest - click on the registor
+11:02:35.020 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationPageTest - *******starting the test case******
+11:02:35.021 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationPageTest - click on the myaccount
+11:02:35.163 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationPageTest - pass the values in the resgistration page
+11:02:35.205 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationPageTest - click on the registor
+11:02:35.818 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationPageTest - pass the values in the resgistration page
+11:02:36.187 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationPageTest - *******starting the test case******
+11:02:36.188 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationPageTest - click on the myaccount
+11:02:36.476 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationPageTest - click on the registor
+11:02:37.366 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationPageTest - validation
+11:02:37.370 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationPageTest - pass the values in the resgistration page
+11:02:37.410 [TestNG-tests-1] ERROR testCases.TC001_AccountRegistrationPageTest - test failed
+11:02:37.410 [TestNG-tests-1] DEBUG testCases.TC001_AccountRegistrationPageTest - debug logs
+11:02:37.552 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationPageTest - validation
+11:02:37.658 [TestNG-tests-2] ERROR testCases.TC001_AccountRegistrationPageTest - test failed
+11:02:37.658 [TestNG-tests-2] DEBUG testCases.TC001_AccountRegistrationPageTest - debug logs
+11:02:38.885 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationPageTest - validation
+11:02:38.903 [TestNG-tests-3] ERROR testCases.TC001_AccountRegistrationPageTest - test failed
+11:02:38.903 [TestNG-tests-3] DEBUG testCases.TC001_AccountRegistrationPageTest - debug logs
+11:18:00.984 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationPageTest - *******starting the test case******
+11:18:01.125 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationPageTest - click on the myaccount
+11:18:01.321 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationPageTest - click on the registor
+11:18:02.155 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationPageTest - *******starting the test case******
+11:18:02.155 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationPageTest - click on the myaccount
+11:18:02.252 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationPageTest - click on the registor
+11:18:02.452 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationPageTest - pass the values in the resgistration page
+11:18:02.885 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationPageTest - pass the values in the resgistration page

@@ -1,0 +1,54 @@
+16:54:08.110 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+16:54:08.121 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:54:08.122 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:54:08.123 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:54:08.128 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+16:54:08.140 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:54:08.141 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:54:08.142 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:54:08.148 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+16:54:08.158 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:54:08.159 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:54:08.159 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:54:08.164 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+16:54:08.172 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:54:08.173 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:54:08.173 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:54:08.178 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+16:55:04.988 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\workspace\05-12-2024\OpencartV121\Master.xml"
+16:55:05.227 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\workspace\05-12-2024\OpencartV121\Master.xml
+
+16:55:54.975 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\workspace\05-12-2024\OpencartV121\Master.xml"
+16:55:55.245 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\workspace\05-12-2024\OpencartV121\Master.xml
+
+16:58:46.663 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\workspace\05-12-2024\OpencartV121\Master.xml"
+16:58:46.892 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\workspace\05-12-2024\OpencartV121\Master.xml
+
+16:59:38.591 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\workspace\05-12-2024\OpencartV121\Master.xml"
+16:59:38.815 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\workspace\05-12-2024\OpencartV121\Master.xml
+
+17:02:34.462 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\workspace\05-12-2024\OpencartV121\Master.xml"
+17:02:34.701 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\workspace\05-12-2024\OpencartV121\Master.xml
+
+17:04:38.693 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\workspace\05-12-2024\OpencartV121\Master.xml"
+17:04:38.912 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\workspace\05-12-2024\OpencartV121\Master.xml
+
+17:05:19.436 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\workspace\05-12-2024\OpencartV121\Master.xml"
+17:05:19.666 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\workspace\05-12-2024\OpencartV121\Master.xml
+
+17:05:26.793 [main] INFO  testCases.TC001_AccountRegistrationPageTest - *******starting the test case******
+17:05:26.828 [main] INFO  testCases.TC001_AccountRegistrationPageTest - click on the myaccount
+17:05:27.015 [main] INFO  testCases.TC001_AccountRegistrationPageTest - click on the registor
+17:05:27.745 [main] INFO  testCases.TC001_AccountRegistrationPageTest - pass the values in the resgistration page
+17:05:29.122 [main] INFO  testCases.TC001_AccountRegistrationPageTest - validation
+17:05:29.192 [main] ERROR testCases.TC001_AccountRegistrationPageTest - test failed
+17:05:29.192 [main] DEBUG testCases.TC001_AccountRegistrationPageTest - debug logs
+17:05:33.636 [main] INFO  testCases.TC002_Login_Test - *******starting the verify_login*****
+17:06:36.756 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\workspace\05-12-2024\OpencartV121\Master.xml"

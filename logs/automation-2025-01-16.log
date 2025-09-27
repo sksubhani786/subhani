@@ -1,0 +1,52 @@
+14:15:44.522 [main] INFO  testCases.TC001_AccountRegistrationPageTest - *******starting the test case******
+14:15:44.571 [main] INFO  testCases.TC001_AccountRegistrationPageTest - click on the myaccount
+14:15:44.741 [main] INFO  testCases.TC001_AccountRegistrationPageTest - click on the registor
+14:15:45.503 [main] INFO  testCases.TC001_AccountRegistrationPageTest - pass the values in the resgistration page
+14:15:47.363 [main] INFO  testCases.TC001_AccountRegistrationPageTest - validation
+14:16:53.268 [main] INFO  testCases.TC001_AccountRegistrationPageTest - *******starting the test case******
+14:16:53.318 [main] INFO  testCases.TC001_AccountRegistrationPageTest - click on the myaccount
+14:16:53.436 [main] INFO  testCases.TC001_AccountRegistrationPageTest - click on the registor
+14:16:54.077 [main] INFO  testCases.TC001_AccountRegistrationPageTest - pass the values in the resgistration page
+14:16:55.992 [main] INFO  testCases.TC001_AccountRegistrationPageTest - validation
+14:17:31.651 [main] INFO  testCases.TC001_AccountRegistrationPageTest - *******starting the test case******
+14:17:31.680 [main] INFO  testCases.TC001_AccountRegistrationPageTest - click on the myaccount
+14:17:32.311 [main] INFO  testCases.TC001_AccountRegistrationPageTest - click on the registor
+14:17:32.970 [main] INFO  testCases.TC001_AccountRegistrationPageTest - pass the values in the resgistration page
+14:17:34.934 [main] INFO  testCases.TC001_AccountRegistrationPageTest - validation
+14:17:34.999 [main] ERROR testCases.TC001_AccountRegistrationPageTest - test failed
+14:18:36.139 [main] INFO  testCases.TC001_AccountRegistrationPageTest - *******starting the test case******
+14:18:36.191 [main] INFO  testCases.TC001_AccountRegistrationPageTest - click on the myaccount
+14:18:36.389 [main] INFO  testCases.TC001_AccountRegistrationPageTest - click on the registor
+14:18:37.066 [main] INFO  testCases.TC001_AccountRegistrationPageTest - pass the values in the resgistration page
+14:18:38.705 [main] INFO  testCases.TC001_AccountRegistrationPageTest - validation
+14:18:38.754 [main] ERROR testCases.TC001_AccountRegistrationPageTest - test failed
+14:18:38.754 [main] DEBUG testCases.TC001_AccountRegistrationPageTest - debug logs
+10:57:19.194 [main] INFO  testCases.TC001_AccountRegistrationPageTest - *******starting the test case******
+10:57:19.246 [main] INFO  testCases.TC001_AccountRegistrationPageTest - click on the myaccount
+10:57:19.346 [main] INFO  testCases.TC001_AccountRegistrationPageTest - click on the registor
+10:57:19.889 [main] INFO  testCases.TC001_AccountRegistrationPageTest - pass the values in the resgistration page
+10:57:21.021 [main] INFO  testCases.TC001_AccountRegistrationPageTest - validation
+10:57:21.053 [main] ERROR testCases.TC001_AccountRegistrationPageTest - test failed
+10:57:21.053 [main] DEBUG testCases.TC001_AccountRegistrationPageTest - debug logs
+10:59:07.986 [main] INFO  testCases.TC001_AccountRegistrationPageTest - *******starting the test case******
+10:59:08.110 [main] INFO  testCases.TC001_AccountRegistrationPageTest - click on the myaccount
+10:59:08.365 [main] INFO  testCases.TC001_AccountRegistrationPageTest - click on the registor
+10:59:08.883 [main] INFO  testCases.TC001_AccountRegistrationPageTest - pass the values in the resgistration page
+10:59:10.076 [main] INFO  testCases.TC001_AccountRegistrationPageTest - validation
+10:59:10.092 [main] ERROR testCases.TC001_AccountRegistrationPageTest - test failed
+10:59:10.092 [main] DEBUG testCases.TC001_AccountRegistrationPageTest - debug logs
+10:59:16.451 [main] INFO  testCases.TC001_AccountRegistrationPageTest - *******starting the test case******
+10:59:16.451 [main] INFO  testCases.TC001_AccountRegistrationPageTest - click on the myaccount
+10:59:16.702 [main] INFO  testCases.TC001_AccountRegistrationPageTest - click on the registor
+10:59:17.386 [main] INFO  testCases.TC001_AccountRegistrationPageTest - pass the values in the resgistration page
+10:59:18.707 [main] INFO  testCases.TC001_AccountRegistrationPageTest - validation
+10:59:18.723 [main] ERROR testCases.TC001_AccountRegistrationPageTest - test failed
+10:59:18.724 [main] DEBUG testCases.TC001_AccountRegistrationPageTest - debug logs
+10:59:24.025 [main] INFO  testCases.TC001_AccountRegistrationPageTest - *******starting the test case******
+10:59:24.026 [main] INFO  testCases.TC001_AccountRegistrationPageTest - click on the myaccount
+10:59:24.272 [main] INFO  testCases.TC001_AccountRegistrationPageTest - click on the registor
+10:59:24.950 [main] INFO  testCases.TC001_AccountRegistrationPageTest - pass the values in the resgistration page
+10:59:26.089 [main] INFO  testCases.TC001_AccountRegistrationPageTest - validation
+10:59:26.102 [main] ERROR testCases.TC001_AccountRegistrationPageTest - test failed
+10:59:26.103 [main] DEBUG testCases.TC001_AccountRegistrationPageTest - debug logs
+11:01:25.179 [main] INFO  testCases.TC001_AccountRegistrationPageTest - *******starting the test case******

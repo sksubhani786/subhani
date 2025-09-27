@@ -1,0 +1,40 @@
+17:06:36.986 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\workspace\05-12-2024\OpencartV121\Master.xml
+
+17:06:48.184 [main] INFO  testCases.TC001_AccountRegistrationPageTest - *******starting the test case******
+17:06:48.213 [main] INFO  testCases.TC001_AccountRegistrationPageTest - click on the myaccount
+17:06:48.309 [main] INFO  testCases.TC001_AccountRegistrationPageTest - click on the registor
+17:06:49.261 [main] INFO  testCases.TC001_AccountRegistrationPageTest - pass the values in the resgistration page
+17:06:50.575 [main] INFO  testCases.TC001_AccountRegistrationPageTest - validation
+17:06:50.627 [main] ERROR testCases.TC001_AccountRegistrationPageTest - test failed
+17:06:50.627 [main] DEBUG testCases.TC001_AccountRegistrationPageTest - debug logs
+17:06:54.394 [main] INFO  testCases.TC002_Login_Test - *******starting the verify_login*****
+17:08:37.105 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\workspace\05-12-2024\OpencartV121\Master.xml"
+17:08:37.338 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\workspace\05-12-2024\OpencartV121\Master.xml
+
+17:08:40.829 [main] INFO  testCases.TC001_AccountRegistrationPageTest - *******starting the test case******
+17:08:40.862 [main] INFO  testCases.TC001_AccountRegistrationPageTest - click on the myaccount
+17:08:40.944 [main] INFO  testCases.TC001_AccountRegistrationPageTest - click on the registor
+17:08:41.741 [main] INFO  testCases.TC001_AccountRegistrationPageTest - pass the values in the resgistration page
+17:08:43.525 [main] INFO  testCases.TC001_AccountRegistrationPageTest - validation
+17:08:43.560 [main] ERROR testCases.TC001_AccountRegistrationPageTest - test failed
+17:08:43.560 [main] DEBUG testCases.TC001_AccountRegistrationPageTest - debug logs
+17:08:48.069 [main] INFO  testCases.TC002_Login_Test - *******starting the verify_login*****
+17:10:09.877 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\workspace\05-12-2024\OpencartV121\Master.xml"
+17:10:10.103 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\workspace\05-12-2024\OpencartV121\Master.xml
+
+17:10:13.271 [main] INFO  testCases.TC001_AccountRegistrationPageTest - *******starting the test case******
+17:10:13.293 [main] INFO  testCases.TC001_AccountRegistrationPageTest - click on the myaccount
+17:10:13.949 [main] INFO  testCases.TC001_AccountRegistrationPageTest - click on the registor
+17:10:14.571 [main] INFO  testCases.TC001_AccountRegistrationPageTest - pass the values in the resgistration page
+17:10:15.795 [main] INFO  testCases.TC001_AccountRegistrationPageTest - validation
+17:10:15.861 [main] ERROR testCases.TC001_AccountRegistrationPageTest - test failed
+17:10:15.861 [main] DEBUG testCases.TC001_AccountRegistrationPageTest - debug logs
+17:10:19.345 [main] INFO  testCases.TC002_Login_Test - *******starting the verify_login*****
+17:10:20.801 [main] INFO  testCases.TC002_Login_Test - ********end the verify_login*****
+17:11:44.863 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\workspace\05-12-2024\OpencartV121\Master.xml"
+17:11:45.078 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\workspace\05-12-2024\OpencartV121\Master.xml
+
